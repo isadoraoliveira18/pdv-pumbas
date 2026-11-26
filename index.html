@@ -13,9 +13,16 @@
 </head>
 
 <body>
+<!-- AVISO -->
+<div class="aviso-topo" id="avisoTopo">
+  🚨 BEM-VINDO AO PUMBAS BURGUER! 🚨
+</div>
+
+
 
 <header class="hero">
   <div class="hero-copy">
+    <img class="marca" src="logo.png" alt="">
     <h1>Pumbas Burguer</h1>
     <a class="ver-menu" href="#hamburguer">Ver cardápio ↓</a>
   </div>
@@ -58,6 +65,8 @@
       <p class="descricao">
         Hambúrguer artesanal 90g, queijo, pão brioche, alface americano e cebola roxa.
       </p>
+      <button type="button" class="ver-ingredientes" aria-haspopup="dialog"
+        onclick="event.stopPropagation(); abrirModalItem(this.closest('.item'))">Ver mais</button>
 
       <div class="quantidade">
         <button type="button" onclick="event.stopPropagation(); alterarQtd('simba', -1)">−</button>
@@ -88,6 +97,8 @@
       <p class="descricao">
         Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano e cebola caramelizada.
       </p>
+      <button type="button" class="ver-ingredientes" aria-haspopup="dialog"
+        onclick="event.stopPropagation(); abrirModalItem(this.closest('.item'))">Ver mais</button>
 
       <div class="quantidade">
         <button type="button" onclick="event.stopPropagation(); alterarQtd('nala', -1)">−</button>
@@ -118,6 +129,8 @@
       <p class="descricao">
         Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano, tomate e bacon.
       </p>
+      <button type="button" class="ver-ingredientes" aria-haspopup="dialog"
+        onclick="event.stopPropagation(); abrirModalItem(this.closest('.item'))">Ver mais</button>
 
       <div class="quantidade">
         <button type="button" onclick="event.stopPropagation(); alterarQtd('pumba', -1)">−</button>
@@ -148,6 +161,8 @@
       <p class="descricao">
         Hambúrguer artesanal 100g, queijo, pão brioche, molho da casa, queijo chapeado e cebola caramelizada.
       </p>
+      <button type="button" class="ver-ingredientes" aria-haspopup="dialog"
+        onclick="event.stopPropagation(); abrirModalItem(this.closest('.item'))">Ver mais</button>
 
       <div class="quantidade">
         <button type="button" onclick="event.stopPropagation(); alterarQtd('mufasa', -1)">−</button>
@@ -178,6 +193,8 @@
       <p class="descricao">
         Hambúrguer artesanal com ingredientes selecionados no pão brioche.
       </p>
+      <button type="button" class="ver-ingredientes" aria-haspopup="dialog"
+        onclick="event.stopPropagation(); abrirModalItem(this.closest('.item'))">Ver mais</button>
 
       <div class="quantidade">
         <button type="button" onclick="event.stopPropagation(); alterarQtd('kiara', -1)">−</button>
@@ -208,6 +225,8 @@
       <p class="descricao">
         Hambúrguer artesanal com duas carnes de 60g, queijo e cebola ao mel no pão brioche.
       </p>
+      <button type="button" class="ver-ingredientes" aria-haspopup="dialog"
+        onclick="event.stopPropagation(); abrirModalItem(this.closest('.item'))">Ver mais</button>
 
       <div class="quantidade">
         <button type="button" onclick="event.stopPropagation(); alterarQtd('timao', -1)">−</button>
