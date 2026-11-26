@@ -1,0 +1,5 @@
+Adicionar comentarios vistos no google
+Adicionar opção de login para ganho de pontos convertidos em descontos futuros  
+Adicionar opção de colocar cartão
+Adicionar botão de sugestão 
+Adicionar login pelo google, para que a pessoa veja os pedidos anteriomente, ou deixe salvo dados do cartão
