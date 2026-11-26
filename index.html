@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pumbas Burguer - Hamburgueria Artesanal</title>
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=fotos-2">
 
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins&display=swap" rel="stylesheet">
 
@@ -13,10 +13,7 @@
 </head>
 
 <body>
-<!-- AVISO -->
-<div class="aviso-topo" id="avisoTopo">
-  🚨 BEM-VINDO AO PUMBAS BURGUER! 🚨
-</div>
+
 
 
 
@@ -51,22 +48,21 @@
 
   <div class="grid">
 
-    <div class="item"
+    <div class="item produto-foto"
          data-nome="Simbas Burguer"
          data-preco="17"
          data-descricao="Hambúrguer artesanal 90g, queijo, pão brioche, alface americano e cebola roxa."
          data-imagens='["imagens/burguer1.jpg"]'
          onclick="abrirModalItem(this)">
-
       <img src="imagens/burguer1.jpg" alt="Simbas Burguer">
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Simbas Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirModalItem(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Simbas Burguer - R$17,00</p>
 
       <p class="descricao">
         Hambúrguer artesanal 90g, queijo, pão brioche, alface americano e cebola roxa.
       </p>
-      <button type="button" class="ver-ingredientes" aria-haspopup="dialog"
-        onclick="event.stopPropagation(); abrirModalItem(this.closest('.item'))">Ver mais</button>
+      
 
       <div class="quantidade">
         <button type="button" onclick="event.stopPropagation(); alterarQtd('simba', -1)">−</button>
@@ -83,22 +79,21 @@
 
     </div>
 
-    <div class="item"
+    <div class="item produto-foto"
          data-nome="Nala Burguer"
          data-preco="20"
          data-descricao="Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano e cebola caramelizada."
          data-imagens='["imagens/burguer2.jpg"]'
          onclick="abrirModalItem(this)">
-
       <img src="imagens/burguer2.jpg" alt="Nala Burguer">
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Nala Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirModalItem(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Nala Burguer - R$20,00</p>
 
       <p class="descricao">
         Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano e cebola caramelizada.
       </p>
-      <button type="button" class="ver-ingredientes" aria-haspopup="dialog"
-        onclick="event.stopPropagation(); abrirModalItem(this.closest('.item'))">Ver mais</button>
+      
 
       <div class="quantidade">
         <button type="button" onclick="event.stopPropagation(); alterarQtd('nala', -1)">−</button>
@@ -115,22 +110,21 @@
 
     </div>
 
-    <div class="item"
+    <div class="item produto-foto"
          data-nome="Pumbas Burguer"
          data-preco="25"
          data-descricao="Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano, tomate e bacon."
          data-imagens='["imagens/burguer3.jpg"]'
          onclick="abrirModalItem(this)">
-
       <img src="imagens/burguer3.jpg" alt="Pumbas Burguer">
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Pumbas Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirModalItem(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Pumbas Burguer - R$25,00</p>
 
       <p class="descricao">
         Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano, tomate e bacon.
       </p>
-      <button type="button" class="ver-ingredientes" aria-haspopup="dialog"
-        onclick="event.stopPropagation(); abrirModalItem(this.closest('.item'))">Ver mais</button>
+      
 
       <div class="quantidade">
         <button type="button" onclick="event.stopPropagation(); alterarQtd('pumba', -1)">−</button>
@@ -147,22 +141,21 @@
 
     </div>
 
-    <div class="item"
+    <div class="item produto-foto"
          data-nome="Mufasa Burguer"
          data-preco="24"
          data-descricao="Hambúrguer artesanal 100g, queijo, pão brioche, molho da casa, queijo chapeado e cebola caramelizada."
          data-imagens='["imagens/burguer5.jpg"]'
          onclick="abrirModalItem(this)">
-
       <img src="imagens/burguer5.jpg" alt="Mufasa Burguer">
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Mufasa Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirModalItem(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Mufasa Burguer - R$24,00</p>
 
       <p class="descricao">
         Hambúrguer artesanal 100g, queijo, pão brioche, molho da casa, queijo chapeado e cebola caramelizada.
       </p>
-      <button type="button" class="ver-ingredientes" aria-haspopup="dialog"
-        onclick="event.stopPropagation(); abrirModalItem(this.closest('.item'))">Ver mais</button>
+      
 
       <div class="quantidade">
         <button type="button" onclick="event.stopPropagation(); alterarQtd('mufasa', -1)">−</button>
@@ -179,22 +172,21 @@
 
     </div>
 
-    <div class="item"
+    <div class="item produto-foto"
          data-nome="Kiara Burguer"
          data-preco="24"
          data-descricao="Hambúrguer artesanal com ingredientes selecionados no pão brioche."
          data-imagens='["imagens/burguer4.jpg"]'
          onclick="abrirModalItem(this)">
-
       <img src="imagens/burguer4.jpg" alt="Kiara Burguer">
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Kiara Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirModalItem(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Kiara Burguer - R$24,00</p>
 
       <p class="descricao">
         Hambúrguer artesanal com ingredientes selecionados no pão brioche.
       </p>
-      <button type="button" class="ver-ingredientes" aria-haspopup="dialog"
-        onclick="event.stopPropagation(); abrirModalItem(this.closest('.item'))">Ver mais</button>
+      
 
       <div class="quantidade">
         <button type="button" onclick="event.stopPropagation(); alterarQtd('kiara', -1)">−</button>
@@ -211,22 +203,21 @@
 
     </div>
 
-    <div class="item"
+    <div class="item produto-foto"
          data-nome="Timão Burguer"
          data-preco="25"
          data-descricao="Hambúrguer artesanal com duas carnes de 60g, queijo e cebola ao mel no pão brioche."
          data-imagens='["imagens/timao.jpg"]'
          onclick="abrirModalItem(this)">
-
       <img src="imagens/timao.jpg" alt="Timão Burguer">
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Timão Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirModalItem(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Timão Burguer - R$25,00</p>
 
       <p class="descricao">
         Hambúrguer artesanal com duas carnes de 60g, queijo e cebola ao mel no pão brioche.
       </p>
-      <button type="button" class="ver-ingredientes" aria-haspopup="dialog"
-        onclick="event.stopPropagation(); abrirModalItem(this.closest('.item'))">Ver mais</button>
+      
 
       <div class="quantidade">
         <button type="button" onclick="event.stopPropagation(); alterarQtd('timao', -1)">−</button>
@@ -253,8 +244,9 @@
 
   <div class="grid">
 
-    <div class="item">
+    <div class="item produto-foto" data-nome="Refrigerante Lata" data-preco="6" data-descricao="Lata 350ml gelada. Pergunte os sabores disponíveis." data-imagens='["imagens/lata.png"]' >
       <img src="imagens/lata.png" alt="Refrigerante Lata">
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Refrigerante Lata" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirModalItem(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Refrigerante Lata - R$6,00</p>
 
@@ -276,8 +268,9 @@
       </button>
     </div>
 
-    <div class="item">
+    <div class="item produto-foto" data-nome="Refrigerante Litro" data-preco="8" data-descricao="Garrafa 1 litro gelada. Pergunte os sabores disponíveis." data-imagens='["imagens/litro.jpg"]' >
       <img src="imagens/litro.jpg" alt="Refrigerante Litro">
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Refrigerante Litro" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirModalItem(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Refrigerante Litro - R$8,00</p>
 
@@ -299,8 +292,9 @@
       </button>
     </div>
 
-      <div class="item">
+      <div class="item produto-foto" data-nome="Refrigerante 2 L" data-preco="15" data-descricao="Garrafa 2 litros gelada. Pergunte os sabores disponíveis." data-imagens='["imagens/litro.jpg"]' >
       <img src="imagens/litro.jpg" alt="Refrigerante 2 L">
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Refrigerante 2 L" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirModalItem(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Refrigerante 2 L - R$15,00</p>
 
@@ -330,8 +324,9 @@
 
   <div class="grid">
 
-    <div class="item">
-  <img src="imagens/isca.jpg" alt="Isca de Frango">
+    <div class="item produto-foto" data-nome="Isca de Frango 250g" data-preco="25" data-descricao="Iscas de frango empanadas e crocantes, fritas na hora. Acompanha 2 molhos." data-imagens='["imagens/isca.jpg"]' >
+      <img src="imagens/isca.jpg" alt="Isca de Frango">
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Isca de Frango 250g" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirModalItem(this.parentElement)"><span>Clique para ver mais</span></button>
 
   <p class="nome">Isca de Frango - R$25,00</p>
 
@@ -359,8 +354,9 @@
 <section id="batata">
   <h2>🍟 Batatas</h2>
   <div class="grid">
-    <div class="item">
+    <div class="item produto-foto" data-nome="Batata com Bacon e Cheddar" data-preco="20" data-descricao="Porção de batatas fritas crocantes cobertas com bacon e cheddar cremoso." data-imagens='["imagens/batatached.jpg"]' >
       <img src="imagens/batatached.jpg" alt="Batata com Bacon e Cheddar">
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata com Bacon e Cheddar" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirModalItem(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Batata c/ Bacon e Cheddar - R$20,00</p>
 
@@ -383,8 +379,9 @@
     </div>
 
 
-    <div class="item">
+    <div class="item produto-foto" data-nome="Batata Pequena" data-preco="12" data-descricao="Porção pequena de batatas fritas crocantes." data-imagens='["imagens/batata.jpg"]' >
       <img src="imagens/batata.jpg" alt="Batata Pequena">
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata Pequena" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirModalItem(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Batata Pequena - R$12,00</p>
 
@@ -406,8 +403,9 @@
       </button>
     </div>
 
-    <div class="item">
+    <div class="item produto-foto" data-nome="Batata Média" data-preco="17" data-descricao="Porção média de batatas fritas crocantes." data-imagens='["imagens/batata.jpg"]' >
       <img src="imagens/batata.jpg" alt="Batata Média">
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata Média" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirModalItem(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Batata Média - R$17,00</p>
 
@@ -429,8 +427,9 @@
       </button>
     </div>
 
-    <div class="item">
+    <div class="item produto-foto" data-nome="Batata Grande" data-preco="25" data-descricao="Porção grande de batatas fritas crocantes." data-imagens='["imagens/batata.jpg"]' >
       <img src="imagens/batata.jpg" alt="Batata Grande">
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata Grande" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirModalItem(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Batata Grande - R$25,00</p>
 
@@ -461,8 +460,9 @@
 
   <div class="grid">
 
-    <div class="item">
+    <div class="item produto-foto" data-nome="Combo Rei Leão" data-preco="32" data-descricao="Hambúrguer + batata pequena + refrigerante lata." data-imagens='["imagens/combo.jpg"]' >
       <img src="imagens/combo.jpg" alt="Combo Rei Leão">
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Combo Rei Leão" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirModalItem(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Combo Rei Leão - R$32,00</p>
 
@@ -508,7 +508,7 @@
 </div></main>
 
 
-<div id="modalDetalhes" class="modal-detalhes">
+<div id="modalDetalhes" role="dialog" aria-label="Detalhes do produto" class="modal-detalhes">
   <div class="modal-conteudo">
 
     <button class="fechar-modal" onclick="fecharModal()">
