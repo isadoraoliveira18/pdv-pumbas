@@ -3,159 +3,503 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pumbas Burguer - Sua Hamburgueria Artesanal</title>
-  <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins&display=swap" rel="stylesheet">
-</head>
-<body>
- <!-- CABEÇALHO -->
-<header class="cabecalho">
-  <img src="imagens/logo.png" alt="Logo Pumbas Burguer" class="logo-grande">
+  <title>Pumbas Burguer - Hamburgueria Artesanal</title>
 
-  <div class="titulo-central">
-    <h1 class="titulo-principal">PUMBAS BURGUER</h1>
-    <h2 class="subtitulo"> Bem vindo ao Pumba's Burguer</h2>
-    <h3 class="descricao"> Hamburgueria artesanal - Pumba I (Cruz das Almas - BA)</h3>
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+<!-- AVISO -->
+<div class="aviso-topo" id="avisoTopo">
+  Seja bem-vindo! A Pumbas agradece a preferência.
+</div>
+
+
+
+<header class="entrada">
+  <div class="capa">
+    <img src="imagens/capa.jpg" alt="Pumbas Burguer — hambúrgueres artesanais">
   </div>
+  <div class="atalho"><a class="ver-menu" href="#hamburguer">Ver cardápio ↓</a></div>
+  <aside class="hero-lateral">
+    <nav aria-label="Categorias do cardápio"><ul>
+      <li><a href="#hamburguer">Hambúrgueres</a></li>
+      <li><a href="#petiscos">Petiscos</a></li>
+      <li><a href="#batata">Batatas</a></li>
+      <li><a href="#bebida">Bebidas</a></li>
+      <li><a href="#combo">Combos</a></li>
+    </ul></nav>
+    <!-- Para trocar o Instagram, edite o endereço abaixo. -->
+    <a class="instagram" href="https://www.instagram.com/pumbasburguer_75/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+  </aside>
 </header>
 
-<button id="btnTopo" title="Voltar ao topo">&#8679;</button>
+<main>
 
-  <!-- MENU SUPERIOR -->
-  <nav class="menu">
-    <ul>
-      <li><a href="#hamburguer">Hambúrguer</a></li>
-      <li><a href="#batata">Batata</a></li>
-      <li><a href="#bebida">Bebida</a></li>
-    </ul>
-  </nav>
+<section class="menu-lateral">
 
-  <!-- CONTEÚDO PRINCIPAL -->
-  <main>
-    <section class="menu-lateral">
 
-      <!-- HAMBÚRGUERES -->
-      <section id="hamburguer">
-        <h2>🍔 Hambúrgueres</h2>
-        <div class="grid">
-          <div class="item" onclick="addToCart('Simbas Burguer', 15)">
-            <img src="imagens/burguer1.jpg" alt="Simbas Burguer">
-            <p class="nome">Simbas Burguer - R$15,00</p>
-            <small>Pão brioche, carne artesanal, queijo, alface americano e maionese artesanal.</small>
-          </div>
-          <div class="item" onclick="addToCart('Nala Burguer', 18)">
-            <img src="imagens/burguer2.jpg" alt="Nala Burguer">
-            <p class="nome">Nala Burguer - R$18,00</p>
-            <small>Cebola caramelizada e molho da casa.</small>
-          </div>
-          <div class="item" onclick="addToCart('Timão Burguer', 20)">
-            <img src="imagens/burguer3.jpg" alt="Timão Burguer">
-            <p class="nome">Timão Burguer - R$20,00</p>
-            <small>Molho da casa, bacon e tomate.</small>
-          </div>
-          <div class="item" onclick="addToCart('Kiara Burguer', 22)">
-            <img src="imagens/burguer4.jpg" alt="Kiara Burguer">
-            <p class="nome">Kiara Burguer - R$22,00</p>
-            <small>Bacon, barbecue e cebola chapeada ao molho.</small>
-          </div>
-          <div class="item" onclick="addToCart('Mufasa Burguer', 25)">
-            <img src="imagens/burguer5.jpg" alt="Mufasa Burguer">
-            <p class="nome">Mufasa Burguer - R$25,00</p>
-            <small>Queijo chapeado, molho da casa e cebola caramelizada.</small>
-          </div>
-        </div>
-      </section>
-<!-- ADICIONAIS -->
-<section id="adicionais">
-  <h2>🥓 Adicionais</h2>
-  <div class="grid adicionais-grid">
+<section id="hamburguer">
+  <h2>🍔 Hambúrgueres</h2>
 
-    <div class="item adicional" onclick="addToCart('Adicional Carne', 5)">
-      <img src="imagens/carne.jpg" alt="Adicional Carne">
-      <p>Carne Extra - R$5,00</p>
+  <div class="grid">
+
+    <div class="item"
+         data-nome="Simbas Burguer"
+         data-preco="17"
+         data-descricao="Hambúrguer artesanal 90g, queijo, pão brioche, alface americano e cebola roxa."
+         data-imagens='["imagens/burguer1.jpg"]'
+         onclick="abrirModalItem(this)">
+
+      <img src="imagens/burguer1.jpg" alt="Simbas Burguer">
+
+      <p class="nome">Simbas Burguer - R$17,00</p>
+
+      <p class="descricao">
+        Hambúrguer artesanal 90g, queijo, pão brioche, alface americano e cebola roxa.
+      </p>
+
+      <div class="quantidade">
+        <button type="button" onclick="event.stopPropagation(); alterarQtd('simba', -1)">−</button>
+        <span id="qtd-simba">0</span>
+        <button type="button" onclick="event.stopPropagation(); alterarQtd('simba', 1)">+</button>
+      </div>
+
+      <button
+        type="button"
+        class="btn-add"
+        onclick="event.stopPropagation(); addToCart('Simbas Burguer', 17, 'simba')">
+        Adicionar
+      </button>
+
     </div>
 
-    <div class="item adicional" onclick="addToCart('Adicional Queijo', 4)">
-      <img src="imagens/queijo.jpg" alt="Adicional Queijo">
-      <p>Queijo - R$4,00</p>
+    <div class="item"
+         data-nome="Nala Burguer"
+         data-preco="20"
+         data-descricao="Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano e cebola caramelizada."
+         data-imagens='["imagens/burguer2.jpg"]'
+         onclick="abrirModalItem(this)">
+
+      <img src="imagens/burguer2.jpg" alt="Nala Burguer">
+
+      <p class="nome">Nala Burguer - R$20,00</p>
+
+      <p class="descricao">
+        Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano e cebola caramelizada.
+      </p>
+
+      <div class="quantidade">
+        <button type="button" onclick="event.stopPropagation(); alterarQtd('nala', -1)">−</button>
+        <span id="qtd-nala">0</span>
+        <button type="button" onclick="event.stopPropagation(); alterarQtd('nala', 1)">+</button>
+      </div>
+
+      <button
+        type="button"
+        class="btn-add"
+        onclick="event.stopPropagation(); addToCart('Nala Burguer', 20, 'nala')">
+        Adicionar
+      </button>
+
     </div>
 
-    <div class="item adicional" onclick="addToCart('Adicional Molho', 3)">
-      <img src="imagens/molho.jpg" alt="Molho Especial">
-      <p>Molho Especial - R$3,00</p>
+    <div class="item"
+         data-nome="Pumbas Burguer"
+         data-preco="25"
+         data-descricao="Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano, tomate e bacon."
+         data-imagens='["imagens/burguer3.jpg"]'
+         onclick="abrirModalItem(this)">
+
+      <img src="imagens/burguer3.jpg" alt="Pumbas Burguer">
+
+      <p class="nome">Pumbas Burguer - R$25,00</p>
+
+      <p class="descricao">
+        Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano, tomate e bacon.
+      </p>
+
+      <div class="quantidade">
+        <button type="button" onclick="event.stopPropagation(); alterarQtd('pumba', -1)">−</button>
+        <span id="qtd-pumba">0</span>
+        <button type="button" onclick="event.stopPropagation(); alterarQtd('pumba', 1)">+</button>
+      </div>
+
+      <button
+        type="button"
+        class="btn-add"
+        onclick="event.stopPropagation(); addToCart('Pumbas Burguer', 25, 'pumba')">
+        Adicionar
+      </button>
+
     </div>
 
-    <div class="item adicional" onclick="addToCart('Adicional Salada', 2)">
-      <img src="imagens/salada.jpg" alt="Adicional Salada">
-      <p>Salada - R$2,00</p>
+    <div class="item"
+         data-nome="Mufasa Burguer"
+         data-preco="24"
+         data-descricao="Hambúrguer artesanal 100g, queijo, pão brioche, molho da casa, queijo chapeado e cebola caramelizada."
+         data-imagens='["imagens/burguer5.jpg"]'
+         onclick="abrirModalItem(this)">
+
+      <img src="imagens/burguer5.jpg" alt="Mufasa Burguer">
+
+      <p class="nome">Mufasa Burguer - R$24,00</p>
+
+      <p class="descricao">
+        Hambúrguer artesanal 100g, queijo, pão brioche, molho da casa, queijo chapeado e cebola caramelizada.
+      </p>
+
+      <div class="quantidade">
+        <button type="button" onclick="event.stopPropagation(); alterarQtd('mufasa', -1)">−</button>
+        <span id="qtd-mufasa">0</span>
+        <button type="button" onclick="event.stopPropagation(); alterarQtd('mufasa', 1)">+</button>
+      </div>
+
+      <button
+        type="button"
+        class="btn-add"
+        onclick="event.stopPropagation(); addToCart('Mufasa Burguer', 24, 'mufasa')">
+        Adicionar
+      </button>
+
     </div>
 
-    <div class="item adicional" onclick="addToCart('Adicional Bacon', 5)">
-      <img src="imagens/bacon.jpg" alt="Adicional Bacon">
-      <p>Bacon - R$5,00</p>
+    <div class="item"
+         data-nome="Kiara Burguer"
+         data-preco="24"
+         data-descricao="Hambúrguer artesanal com ingredientes selecionados no pão brioche."
+         data-imagens='["imagens/burguer4.jpg"]'
+         onclick="abrirModalItem(this)">
+
+      <img src="imagens/burguer4.jpg" alt="Kiara Burguer">
+
+      <p class="nome">Kiara Burguer - R$24,00</p>
+
+      <p class="descricao">
+        Hambúrguer artesanal com ingredientes selecionados no pão brioche.
+      </p>
+
+      <div class="quantidade">
+        <button type="button" onclick="event.stopPropagation(); alterarQtd('kiara', -1)">−</button>
+        <span id="qtd-kiara">0</span>
+        <button type="button" onclick="event.stopPropagation(); alterarQtd('kiara', 1)">+</button>
+      </div>
+
+      <button
+        type="button"
+        class="btn-add"
+        onclick="event.stopPropagation(); addToCart('Kiara Burguer', 24, 'kiara')">
+        Adicionar
+      </button>
+
     </div>
 
-    <div class="item adicional" onclick="addToCart('Cebola Caramelizada', 4)">
-      <img src="imagens/cebola.jpg" alt="Cebola Caramelizada">
-      <p>Cebola Caramelizada - R$4,00</p>
+    <div class="item"
+         data-nome="Timão Burguer"
+         data-preco="25"
+         data-descricao="Hambúrguer artesanal com duas carnes de 60g, queijo e cebola ao mel no pão brioche."
+         data-imagens='["imagens/timao.jpg"]'
+         onclick="abrirModalItem(this)">
+
+      <img src="imagens/timao.jpg" alt="Timão Burguer">
+
+      <p class="nome">Timão Burguer - R$25,00</p>
+
+      <p class="descricao">
+        Hambúrguer artesanal com duas carnes de 60g, queijo e cebola ao mel no pão brioche.
+      </p>
+
+      <div class="quantidade">
+        <button type="button" onclick="event.stopPropagation(); alterarQtd('timao', -1)">−</button>
+        <span id="qtd-timao">0</span>
+        <button type="button" onclick="event.stopPropagation(); alterarQtd('timao', 1)">+</button>
+      </div>
+
+      <button
+        type="button"
+        class="btn-add"
+        onclick="event.stopPropagation(); addToCart('Timão Burguer', 25, 'timao')">
+        Adicionar
+      </button>
+
     </div>
 
   </div>
 </section>
-      <!-- BATATAS -->
-      <section id="batata">
-        <h2>🍟 Batatas</h2>
-        <div class="grid">
-          <div class="item" onclick="addToCart('Batata Pequena', 10)">
-            <img src="imagens/batata.jpg" alt="Batata Pequena">
-            <p>Batata Pequena - R$10,00</p>
-            <small>Porção de 150g.</small>
-          </div>
-          <div class="item" onclick="addToCart('Batata Média', 15)">
-            <img src="imagens/batata.jpg" alt="Batata Média">
-            <p>Batata Média - R$15,00</p>
-            <small>Porção de 250g.</small>
-          </div>
-          </div>
-      </section>
 
-      <!-- BEBIDAS -->
-      <section id="bebida">
-        <h2>🥤 Bebidas</h2>
-        <div class="grid">
-          <!-- Refrigerantes -->
-          <div class="item" onclick="addToCart('Pepsi Lata', 5)">
-            <img src="imagens/pepsi.jpg" alt="Pepsi Lata">
-            <p>Pepsi Lata - R$5,00</p>
-          </div>
-          <div class="item" onclick="addToCart('Antártica Lata', 5)">
-            <img src="imagens/lataG.jpg" alt="Antártica Lata">
-            <p>Antártica Lata - R$5,00</p>
-          </div>
 
-          <!-- Cervejas -->
-          <div class="item" onclick="addToCart('Heineken Long Neck', 11)">
-            <img src="imagens/hei.jpg" alt="Heineken Long Neck">
-            <p>Heineken Long Neck - R$11,00</p>
-          </div>
-          <div class="item" onclick="addToCart('Amstel Long Neck', 9)">
-            <img src="imagens/amstel.jpg" alt="Amstel Long Neck">
-            <p>Amstel Long Neck - R$9,00</p>
-          </div>
-          <div class="item" onclick="addToCart('Skol Long Neck', 5)">
-            <img src="imagens/sk.jpg" alt="Skol Long Neck">
-            <p>Skol Long Neck - R$5,00</p>
-          </div>
-        </div>
-      </section>
+<section id="bebida">
+  <h2>🥤 Bebidas</h2>
 
-    </section>
+  <div class="grid">
 
-    <!-- CARRINHO -->
-    <aside class="carrinho"></aside>
-  
-  </main>
+    <div class="item">
+      <img src="imagens/lata.png" alt="Refrigerante Lata">
 
-  <script src="script.js"></script>
+      <p class="nome">Refrigerante Lata - R$5,50</p>
+
+      <p class="descricao">
+        Lata 350ml gelada. Pergunte os sabores disponíveis.
+      </p>
+
+      <div class="quantidade">
+        <button type="button" onclick="alterarQtd('refrilata', -1)">−</button>
+        <span id="qtd-refrilata">0</span>
+        <button type="button" onclick="alterarQtd('refrilata', 1)">+</button>
+      </div>
+
+      <button
+        type="button"
+        class="btn-add"
+        onclick="addToCart('Refrigerante Lata', 5.50, 'refrilata')">
+        Adicionar
+      </button>
+    </div>
+
+    <div class="item">
+      <img src="imagens/litro.jpg" alt="Refrigerante Litro">
+
+      <p class="nome">Refrigerante Litro - R$8,00</p>
+
+      <p class="descricao">
+        Garrafa 1 litro gelada. Pergunte os sabores disponíveis.
+      </p>
+
+      <div class="quantidade">
+        <button type="button" onclick="alterarQtd('refrilitro', -1)">−</button>
+        <span id="qtd-refrilitro">0</span>
+        <button type="button" onclick="alterarQtd('refrilitro', 1)">+</button>
+      </div>
+
+      <button
+        type="button"
+        class="btn-add"
+        onclick="addToCart('Refrigerante Litro', 8, 'refrilitro')">
+        Adicionar
+      </button>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="petiscos">
+  <h2>🍗 Petiscos</h2>
+
+  <div class="grid">
+
+    <div class="item">
+  <img src="imagens/isca.jpg" alt="Isca de Frango">
+
+  <p class="nome">Isca de Frango - R$25,00</p>
+
+  <p class="descricao">
+    Iscas de frango empanadas e crocantes, fritas na hora. Acompanha 2 molhos.
+  </p>
+
+  <div class="quantidade">
+    <button type="button" onclick="alterarQtd('iscaFrango250', -1)">−</button>
+    <span id="qtd-iscaFrango250">0</span>
+    <button type="button" onclick="alterarQtd('iscaFrango250', 1)">+</button>
+  </div>
+
+  <button
+    type="button"
+    class="btn-add"
+    onclick="addToCart('Isca de Frango 250g', 25, 'iscaFrango250')">
+    Adicionar
+  </button>
+</div>
+
+  </div>
+</section>
+
+<section id="batata">
+  <h2>🍟 Batatas</h2>
+  <div class="grid">
+    <div class="item">
+      <img src="imagens/batatached.jpg" alt="Batata com Bacon e Cheddar">
+
+      <p class="nome">Batata c/ Bacon e Cheddar - R$20,00</p>
+
+      <p class="descricao">
+        Porção de batatas fritas crocantes cobertas com bacon e cheddar cremoso.
+      </p>
+
+      <div class="quantidade">
+        <button type="button" onclick="alterarQtd('batataBaconCheddar', -1)">−</button>
+        <span id="qtd-batataBaconCheddar">0</span>
+        <button type="button" onclick="alterarQtd('batataBaconCheddar', 1)">+</button>
+      </div>
+
+      <button
+        type="button"
+        class="btn-add"
+        onclick="addToCart('Batata com Bacon e Cheddar', 20, 'batataBaconCheddar')">
+        Adicionar
+      </button>
+    </div>
+
+
+    <div class="item">
+      <img src="imagens/batata.jpg" alt="Batata Pequena">
+
+      <p class="nome">Batata Pequena - R$12,00</p>
+
+      <p class="descricao">
+        Porção pequena de batatas fritas crocantes.
+      </p>
+
+      <div class="quantidade">
+        <button type="button" onclick="alterarQtd('batataP', -1)">−</button>
+        <span id="qtd-batataP">0</span>
+        <button type="button" onclick="alterarQtd('batataP', 1)">+</button>
+      </div>
+
+      <button
+        type="button"
+        class="btn-add"
+        onclick="addToCart('Batata Pequena', 12, 'batataP')">
+        Adicionar
+      </button>
+    </div>
+
+    <div class="item">
+      <img src="imagens/batata.jpg" alt="Batata Média">
+
+      <p class="nome">Batata Média - R$17,00</p>
+
+      <p class="descricao">
+        Porção média de batatas fritas crocantes.
+      </p>
+
+      <div class="quantidade">
+        <button type="button" onclick="alterarQtd('batataM', -1)">−</button>
+        <span id="qtd-batataM">0</span>
+        <button type="button" onclick="alterarQtd('batataM', 1)">+</button>
+      </div>
+
+      <button
+        type="button"
+        class="btn-add"
+        onclick="addToCart('Batata Média', 17, 'batataM')">
+        Adicionar
+      </button>
+    </div>
+
+    <div class="item">
+      <img src="imagens/batata.jpg" alt="Batata Grande">
+
+      <p class="nome">Batata Grande - R$25,00</p>
+
+      <p class="descricao">
+        Porção grande de batatas fritas crocantes.
+      </p>
+
+      <div class="quantidade">
+        <button type="button" onclick="alterarQtd('batataG', -1)">−</button>
+        <span id="qtd-batataG">0</span>
+        <button type="button" onclick="alterarQtd('batataG', 1)">+</button>
+      </div>
+
+      <button
+        type="button"
+        class="btn-add"
+        onclick="addToCart('Batata Grande', 25, 'batataG')">
+        Adicionar
+      </button>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="combo">
+  <h2>🍔 Combos</h2>
+
+  <div class="grid">
+
+    <div class="item">
+      <img src="imagens/combo.jpg" alt="Combo Rei Leão">
+
+      <p class="nome">Combo Rei Leão - R$32,00</p>
+
+      <p class="descricao">
+        Hambúrguer + batata pequena + refrigerante lata.
+      </p>
+
+      <div class="quantidade">
+        <button type="button" onclick="alterarQtd('combo1', -1)">−</button>
+        <span id="qtd-combo1">0</span>
+        <button type="button" onclick="alterarQtd('combo1', 1)">+</button>
+      </div>
+
+      <button
+        type="button"
+        class="btn-add"
+        onclick="addToCart('Combo Rei Leão', 32, 'combo1')">
+        Adicionar
+      </button>
+    </div>
+  </div>
+</section>
+
+</section>
+
+<section class="local" aria-labelledby="local-titulo">
+  <div>
+    <h2 id="local-titulo">Localização e delivery</h2>
+    <address>Av. Pumba, 1 · Zona Rural<br>Cruz das Almas – BA · 44380-000</address>
+    <p>Temos opções de delivery para a região.</p>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-12.6494896%2C-39.1528117" target="_blank" rel="noopener noreferrer">Como chegar ↗</a>
+  </div>
+  <iframe title="Localização da Pumbas Burguer" loading="lazy" src="https://maps.google.com/maps?q=-12.6494896%2C-39.1528117&amp;z=17&amp;output=embed"></iframe>
+</section>
+</main>
+
+
+<div id="modalDetalhes" class="modal-detalhes">
+  <div class="modal-conteudo">
+
+    <button class="fechar-modal" onclick="fecharModal()">
+      ✕
+    </button>
+
+    <div class="modal-imagens">
+      <img id="modalImagemPrincipal" src="" alt="Hambúrguer">
+
+      <div id="modalMiniaturas" class="miniaturas"></div>
+    </div>
+
+    <div class="modal-info">
+      <h2 id="modalNome"></h2>
+
+      <p id="modalDescricao"></p>
+
+      <p class="modal-preco" id="modalPreco"></p>
+
+      <button class="btn-add" onclick="adicionarDoModal()">
+        Adicionar ao carrinho
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<div class="carrinho-barra" onclick="abrirCarrinho()">
+  <span>🛒 Meu Carrinho</span>
+  <span class="carrinho-numero">0</span>
+</div>
+
+
+<div id="carrinhoPopup" class="carrinho-popup"></div>
+
+<script src="script.js"></script>
+
+
 </body>
 </html>

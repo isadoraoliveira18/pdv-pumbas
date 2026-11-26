@@ -10,36 +10,35 @@
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<!-- AVISO -->
-<div class="aviso-topo" id="avisoTopo">
-  🚨Seja bem-vindo ao Pumbas Burguer! Qualquer problema, entre em contato conosco! 75982183914🚨
-</div>
-
 </head>
 
 <body>
 
-<header class="cabecalho">
-  <div class="titulo-central">
-    <h1 class="titulo-principal">PUMBAS BURGUER</h1>
+<header class="hero">
+  <div class="hero-copy">
+    <h1>Pumbas Burguer</h1>
+    <a class="ver-menu" href="#hamburguer">Ver cardápio ↓</a>
   </div>
+  <img class="hero-foto" src="imagens/capa.jpg" alt="Hambúrguer artesanal Pumbas Burguer">
+  <aside class="hero-lateral">
+    <nav aria-label="Categorias do cardápio"><ul>
+      <li><a href="#hamburguer">Hambúrgueres</a></li>
+      <li><a href="#petiscos">Petiscos</a></li>
+      <li><a href="#batata">Batatas</a></li>
+      <li><a href="#bebida">Bebidas</a></li>
+      <li><a href="#combo">Combos</a></li>
+      <li><a href="#promocoes">Promoções da semana</a></li>
+    </ul></nav>
+    <!-- Para trocar o Instagram, edite o endereço abaixo. -->
+    <a class="instagram" href="https://www.instagram.com/pumbasburguer_75/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+  </aside>
 </header>
-
-<nav class="menu">
-  <ul>
-    <li><a href="#hamburguer">Hambúrguer</a></li>
-    <li><a href="#batata">Batata</a></li>
-    <li><a href="#bebida">Bebida</a></li>
-    <li><a href="#petiscos">Petiscos</a></li>
-    <li><a href="#combo">Combos</a></li>
-  </ul>
-</nav>
 
 <main>
 
 <section class="menu-lateral">
 
-<!-- HAMBÚRGUERES -->
+
 <section id="hamburguer">
   <h2>🍔 Hambúrgueres</h2>
 
@@ -225,10 +224,11 @@
 
     </div>
 
+  <article class="item novidade"><span aria-hidden="true">?</span><h3 class="nome">Surpresa</h3><p>Em breve</p></article>
   </div>
 </section>
 
-<!-- BEBIDAS -->
+
 <section id="bebida">
   <h2>🥤 Bebidas</h2>
 
@@ -237,7 +237,7 @@
     <div class="item">
       <img src="imagens/lata.png" alt="Refrigerante Lata">
 
-      <p class="nome">Refrigerante Lata - R$5,50</p>
+      <p class="nome">Refrigerante Lata - R$6,00</p>
 
       <p class="descricao">
         Lata 350ml gelada. Pergunte os sabores disponíveis.
@@ -252,7 +252,7 @@
       <button
         type="button"
         class="btn-add"
-        onclick="addToCart('Refrigerante Lata', 5.50, 'refrilata')">
+        onclick="addToCart('Refrigerante Lata', 6, 'refrilata')">
         Adicionar
       </button>
     </div>
@@ -280,12 +280,34 @@
       </button>
     </div>
 
+      <div class="item">
+      <img src="imagens/litro.jpg" alt="Refrigerante 2 L">
+
+      <p class="nome">Refrigerante 2 L - R$15,00</p>
+
+      <p class="descricao">
+        Garrafa 2 litros gelada. Pergunte os sabores disponíveis.
+      </p>
+
+      <div class="quantidade">
+        <button type="button" onclick="alterarQtd('refri2l', -1)">−</button>
+        <span id="qtd-refri2l">0</span>
+        <button type="button" onclick="alterarQtd('refri2l', 1)">+</button>
+      </div>
+
+      <button
+        type="button"
+        class="btn-add"
+        onclick="addToCart('Refrigerante 2 L', 15, 'refri2l')">
+        Adicionar
+      </button>
+    </div>
   </div>
 </section>
 
-<!-- PETISCOS -->
+
 <section id="petiscos">
-  <h2>🍗 Petiscos e Batata Frita</h2>
+  <h2>🍗 Petiscos</h2>
 
   <div class="grid">
 
@@ -312,6 +334,12 @@
   </button>
 </div>
 
+  </div>
+</section>
+
+<section id="batata">
+  <h2>🍟 Batatas</h2>
+  <div class="grid">
     <div class="item">
       <img src="imagens/batatached.jpg" alt="Batata com Bacon e Cheddar">
 
@@ -335,7 +363,6 @@
       </button>
     </div>
 
-    <div class="grid">
 
     <div class="item">
       <img src="imagens/batata.jpg" alt="Batata Pequena">
@@ -409,7 +436,7 @@
   </div>
 </section>
 
-<!-- COMBOS -->
+
 <section id="combo">
   <h2>🍔 Combos</h2>
 
@@ -437,14 +464,31 @@
         Adicionar
       </button>
     </div>
+  <article class="item novidade"><span aria-hidden="true">Ⅱ</span><h3 class="nome">Combo Dupla</h3><p>Em breve</p></article>
+  <article class="item novidade"><span aria-hidden="true">✦</span><h3 class="nome">Combo Família</h3><p>Em breve</p></article>
   </div>
 </section>
 
 </section>
 
-</main>
+<section id="promocoes"><h2>Promoções da semana</h2>
+<!-- Substitua o texto pela oferta e pelo preço da semana. -->
+<p>Em breve, novas ofertas por aqui.</p></section>
+<section class="local" aria-labelledby="local-titulo">
+  <div>
+    <h2 id="local-titulo">Localização e delivery</h2>
+    <address>Av. Pumba, 1 · Zona Rural<br>Cruz das Almas – BA · 44380-000</address>
+    <p>Temos opções de delivery para a região.</p>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-12.6494896%2C-39.1528117" target="_blank" rel="noopener noreferrer">Como chegar ↗</a>
+  </div>
+  <iframe title="Localização da Pumbas Burguer" loading="lazy" src="https://maps.google.com/maps?q=-12.6494896%2C-39.1528117&amp;z=17&amp;output=embed"></iframe>
+</section>
+<div class="beneficios">
+<article><i class="fa-solid fa-motorcycle" aria-hidden="true"></i><h3>Entrega rápida</h3><p>Seu lanche vai da nossa chapa até você.</p></article>
+<article><i class="fa-solid fa-fire" aria-hidden="true"></i><h3>Pedido quentinho</h3><p>Pode deixar o micro-ondas de lado. É só abrir e aproveitar.</p></article>
+</div></main>
 
-<!-- MODAL -->
+
 <div id="modalDetalhes" class="modal-detalhes">
   <div class="modal-conteudo">
 
@@ -473,16 +517,16 @@
   </div>
 </div>
 
-<!-- BARRA CARRINHO -->
 <div class="carrinho-barra" onclick="abrirCarrinho()">
   <span>🛒 Meu Carrinho</span>
   <span class="carrinho-numero">0</span>
 </div>
 
-<!-- POPUP -->
+
 <div id="carrinhoPopup" class="carrinho-popup"></div>
 
 <script src="script.js"></script>
+
 
 </body>
 </html>
