@@ -5,11 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pumbas Burguer - Hamburgueria Artesanal</title>
 
-  <link rel="stylesheet" href="style.css?v=cardapio-avaliacoes4">
+  <link rel="stylesheet" href="style.css?v=cardapio-menu3">
 
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .bf-selo {
+      display: table;
+      margin: 0 auto .45rem;
+      padding: .25rem .65rem;
+      border-radius: .35rem;
+      background: #181410;
+      color: #ffd66e;
+      font: 700 .78rem/1.4 Poppins, sans-serif;
+      letter-spacing: .04em;
+    }
+    .nome del { font-size: .85em; font-weight: normal; }
+  </style>
 </head>
 
 <body>
@@ -50,14 +63,14 @@
 
     <div class="item produto-foto"
          data-nome="Simbas Burguer"
-         data-preco="17"
+         data-preco="15.30"
          data-descricao="Hambúrguer artesanal 90g, queijo, pão brioche, alface americano e cebola roxa."
          data-imagens='["imagens/burguer1.jpg"]'
          onclick="abrirDetalhesPedido(this)">
       <img src="imagens/burguer1.jpg" alt="Simbas Burguer">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Simbas Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
-      <p class="nome">Simbas Burguer - R$17,00</p>
+      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Simbas Burguer — <del>R$17,00</del> <strong>R$15,30</strong></p>
 
       <p class="descricao">
         Hambúrguer artesanal 90g, queijo, pão brioche, alface americano e cebola roxa.
@@ -73,7 +86,7 @@
       <button
         type="button"
         class="btn-add"
-        onclick="event.stopPropagation(); addToCart('Simbas Burguer', 17, 'simba')">
+        onclick="event.stopPropagation(); addToCart('Simbas Burguer', 15.30, 'simba')">
         Adicionar
       </button>
 
@@ -81,14 +94,14 @@
 
     <div class="item produto-foto"
          data-nome="Nala Burguer"
-         data-preco="20"
+         data-preco="18.00"
          data-descricao="Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano e cebola caramelizada."
          data-imagens='["imagens/burguer2.jpg"]'
          onclick="abrirDetalhesPedido(this)">
       <img src="imagens/burguer2.jpg" alt="Nala Burguer">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Nala Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
-      <p class="nome">Nala Burguer - R$20,00</p>
+      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Nala Burguer — <del>R$20,00</del> <strong>R$18,00</strong></p>
 
       <p class="descricao">
         Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano e cebola caramelizada.
@@ -104,7 +117,7 @@
       <button
         type="button"
         class="btn-add"
-        onclick="event.stopPropagation(); addToCart('Nala Burguer', 20, 'nala')">
+        onclick="event.stopPropagation(); addToCart('Nala Burguer', 18.00, 'nala')">
         Adicionar
       </button>
 
@@ -112,17 +125,17 @@
 
     <div class="item produto-foto"
          data-nome="Pumbas Burguer"
-         data-preco="25"
-         data-descricao="Hambúrguer artesanal 120g, queijo, pão brioche, molho da casa, alface americano, tomate e bacon."
+         data-preco="22.50"
+         data-descricao="Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano, tomate e bacon."
          data-imagens='["imagens/burguer3.jpg"]'
          onclick="abrirDetalhesPedido(this)">
       <img src="imagens/burguer3.jpg" alt="Pumbas Burguer">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Pumbas Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
-      <p class="nome">Pumbas Burguer - R$25,00</p>
+      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Pumbas Burguer — <del>R$25,00</del> <strong>R$22,50</strong></p>
 
       <p class="descricao">
-        Hambúrguer artesanal 120g, queijo, pão brioche, molho da casa, alface americano, tomate e bacon.
+        Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano, tomate e bacon.
       </p>
       
 
@@ -135,7 +148,7 @@
       <button
         type="button"
         class="btn-add"
-        onclick="event.stopPropagation(); addToCart('Pumbas Burguer', 25, 'pumba')">
+        onclick="event.stopPropagation(); addToCart('Pumbas Burguer', 22.50, 'pumba')">
         Adicionar
       </button>
 
@@ -143,14 +156,14 @@
 
     <div class="item produto-foto"
          data-nome="Mufasa Burguer"
-         data-preco="24"
+         data-preco="21.60"
          data-descricao="Hambúrguer artesanal 100g, queijo, pão brioche, molho da casa, queijo chapeado e cebola caramelizada."
          data-imagens='["imagens/burguer5.jpg"]'
          onclick="abrirDetalhesPedido(this)">
       <img src="imagens/burguer5.jpg" alt="Mufasa Burguer">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Mufasa Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
-      <p class="nome">Mufasa Burguer - R$24,00</p>
+      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Mufasa Burguer — <del>R$24,00</del> <strong>R$21,60</strong></p>
 
       <p class="descricao">
         Hambúrguer artesanal 100g, queijo, pão brioche, molho da casa, queijo chapeado e cebola caramelizada.
@@ -166,7 +179,7 @@
       <button
         type="button"
         class="btn-add"
-        onclick="event.stopPropagation(); addToCart('Mufasa Burguer', 24, 'mufasa')">
+        onclick="event.stopPropagation(); addToCart('Mufasa Burguer', 21.60, 'mufasa')">
         Adicionar
       </button>
 
@@ -174,17 +187,17 @@
 
     <div class="item produto-foto"
          data-nome="Kiara Burguer"
-         data-preco="24"
+         data-preco="21.60"
          data-descricao="Hambúrguer artesanal com ingredientes selecionados no pão brioche."
          data-imagens='["imagens/burguer4.jpg"]'
          onclick="abrirDetalhesPedido(this)">
       <img src="imagens/burguer4.jpg" alt="Kiara Burguer">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Kiara Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
-      <p class="nome">Kiara Burguer - R$24,00</p>
+      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Kiara Burguer — <del>R$24,00</del> <strong>R$21,60</strong></p>
 
       <p class="descricao">
-       Hambúrguer artesanal 100g, queijo, pão brioche, Barbecue, Bacon e cebola chapeada.
+        Hambúrguer artesanal com ingredientes selecionados no pão brioche.
       </p>
       
 
@@ -197,7 +210,7 @@
       <button
         type="button"
         class="btn-add"
-        onclick="event.stopPropagation(); addToCart('Kiara Burguer', 24, 'kiara')">
+        onclick="event.stopPropagation(); addToCart('Kiara Burguer', 21.60, 'kiara')">
         Adicionar
       </button>
 
@@ -205,17 +218,17 @@
 
     <div class="item produto-foto"
          data-nome="Timão Burguer"
-         data-preco="25"
+         data-preco="22.50"
          data-descricao="Hambúrguer artesanal com duas carnes de 60g, queijo e cebola ao mel no pão brioche."
          data-imagens='["imagens/timao.jpg"]'
          onclick="abrirDetalhesPedido(this)">
       <img src="imagens/timao.jpg" alt="Timão Burguer">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Timão Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
-      <p class="nome">Timão Burguer - R$25,00</p>
+      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Timão Burguer — <del>R$25,00</del> <strong>R$22,50</strong></p>
 
       <p class="descricao">
-        Hambúrguer artesanal com duas carnes de 60g, queijo coalho ao mel no pão brioche.
+        Hambúrguer artesanal com duas carnes de 60g, queijo e cebola ao mel no pão brioche.
       </p>
       
 
@@ -228,7 +241,7 @@
       <button
         type="button"
         class="btn-add"
-        onclick="event.stopPropagation(); addToCart('Timão Burguer', 25, 'timao')">
+        onclick="event.stopPropagation(); addToCart('Timão Burguer', 22.50, 'timao')">
         Adicionar
       </button>
 
@@ -245,7 +258,7 @@
   <div class="grid">
 
     <div class="item produto-foto" data-nome="Refrigerante Lata" data-preco="6" data-descricao="Lata 350ml gelada. Pergunte os sabores disponíveis." data-imagens='["imagens/lata.png"]' >
-      <img src="imagens/lata.jpg" alt="Refrigerante Lata">
+      <img src="imagens/lata.png" alt="Refrigerante Lata">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Refrigerante Lata" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Refrigerante Lata - R$6,00</p>
@@ -269,7 +282,7 @@
     </div>
 
     <div class="item produto-foto" data-nome="Refrigerante Litro" data-preco="8" data-descricao="Garrafa 1 litro gelada. Pergunte os sabores disponíveis." data-imagens='["imagens/litro.jpg"]' >
-      <img src="imagens/litro.png" alt="Refrigerante Litro">
+      <img src="imagens/litro.jpg" alt="Refrigerante Litro">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Refrigerante Litro" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Refrigerante Litro - R$8,00</p>
@@ -293,7 +306,7 @@
     </div>
 
       <div class="item produto-foto" data-nome="Refrigerante 2 L" data-preco="15" data-descricao="Garrafa 2 litros gelada. Pergunte os sabores disponíveis." data-imagens='["imagens/litro.jpg"]' >
-      <img src="imagens/litro2.png" alt="Refrigerante 2 L">
+      <img src="imagens/litro.jpg" alt="Refrigerante 2 L">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Refrigerante 2 L" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Refrigerante 2 L - R$15,00</p>
@@ -349,14 +362,14 @@
 </div>
 
   
-    <div class="item produto-foto" data-nome="Batata com Bacon e Cheddar" data-preco="20" data-descricao="Porção de batatas fritas crocantes cobertas com bacon e cheddar cremoso." data-imagens='["imagens/batatached.jpg"]' >
+    <div class="item produto-foto" data-nome="Batata com Bacon e Cheddar" data-preco="18.00" data-descricao="Porção de batatas fritas crocantes cobertas com bacon e cheddar cremoso." data-imagens='["imagens/batatached.jpg"]' >
       <img src="imagens/batatached.jpg" alt="Batata com Bacon e Cheddar">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata com Bacon e Cheddar" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
-      <p class="nome">Batata c/ Bacon e Cheddar - R$20,00</p>
+      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Batata c/ Bacon e Cheddar — <del>R$20,00</del> <strong>R$18,00</strong></p>
 
       <p class="descricao">
-        Porção de batatas M caprichada com cheddar cremoso e com bacon.
+        Porção de batatas fritas crocantes cobertas com bacon e cheddar cremoso.
       </p>
 
       <div class="quantidade">
@@ -368,17 +381,17 @@
       <button
         type="button"
         class="btn-add"
-        onclick="addToCart('Batata com Bacon e Cheddar', 24, 'batataBaconCheddar')">
+        onclick="addToCart('Batata com Bacon e Cheddar', 18.00, 'batataBaconCheddar')">
         Adicionar
       </button>
     </div>
 
 
-    <div class="item produto-foto" data-nome="Batata Pequena" data-preco="12" data-descricao="Porção pequena de batatas fritas crocantes." data-imagens='["imagens/batata.jpg"]' >
+    <div class="item produto-foto" data-nome="Batata Pequena" data-preco="10.80" data-descricao="Porção pequena de batatas fritas crocantes." data-imagens='["imagens/batata.jpg"]' >
       <img src="imagens/batata.jpg" alt="Batata Pequena">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata Pequena" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
-      <p class="nome">Batata Pequena - R$12,00</p>
+      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Batata Pequena — <del>R$12,00</del> <strong>R$10,80</strong></p>
 
       <p class="descricao">
         Porção pequena de batatas fritas crocantes.
@@ -393,16 +406,16 @@
       <button
         type="button"
         class="btn-add"
-        onclick="addToCart('Batata Pequena', 12, 'batataP')">
+        onclick="addToCart('Batata Pequena', 10.80, 'batataP')">
         Adicionar
       </button>
     </div>
 
-    <div class="item produto-foto" data-nome="Batata Média" data-preco="17" data-descricao="Porção média de batatas fritas crocantes." data-imagens='["imagens/batata.jpg"]' >
+    <div class="item produto-foto" data-nome="Batata Média" data-preco="15.30" data-descricao="Porção média de batatas fritas crocantes." data-imagens='["imagens/batata.jpg"]' >
       <img src="imagens/batata.jpg" alt="Batata Média">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata Média" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
-      <p class="nome">Batata Média - R$17,00</p>
+      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Batata Média — <del>R$17,00</del> <strong>R$15,30</strong></p>
 
       <p class="descricao">
         Porção média de batatas fritas crocantes.
@@ -417,16 +430,16 @@
       <button
         type="button"
         class="btn-add"
-        onclick="addToCart('Batata Média', 17, 'batataM')">
+        onclick="addToCart('Batata Média', 15.30, 'batataM')">
         Adicionar
       </button>
     </div>
 
-    <div class="item produto-foto" data-nome="Batata Grande" data-preco="25" data-descricao="Porção grande de batatas fritas crocantes." data-imagens='["imagens/batata.jpg"]' >
+    <div class="item produto-foto" data-nome="Batata Grande" data-preco="22.50" data-descricao="Porção grande de batatas fritas crocantes." data-imagens='["imagens/batata.jpg"]' >
       <img src="imagens/batata.jpg" alt="Batata Grande">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata Grande" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
-      <p class="nome">Batata Grande - R$25,00</p>
+      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Batata Grande — <del>R$25,00</del> <strong>R$22,50</strong></p>
 
       <p class="descricao">
         Porção grande de batatas fritas crocantes.
@@ -441,7 +454,7 @@
       <button
         type="button"
         class="btn-add"
-        onclick="addToCart('Batata Grande', 25, 'batataG')">
+        onclick="addToCart('Batata Grande', 22.50, 'batataG')">
         Adicionar
       </button>
     </div>
@@ -487,7 +500,7 @@
 
 <section id="promocoes"><h2>Promoções da semana</h2>
 <!-- Substitua o texto pela oferta e pelo preço da semana. -->
-<p>Em breve, novas ofertas por aqui.</p></section>
+<p>Black Friday: 10% de desconto em todos os hambúrgueres e porções de batata.</p></section>
 <section class="local" aria-labelledby="local-titulo">
   <div>
     <h2 id="local-titulo">Localização e delivery</h2>
@@ -500,14 +513,7 @@
 <div class="beneficios">
 <article><i class="fa-solid fa-motorcycle" aria-hidden="true"></i><h3>Entrega rápida</h3><p>Seu lanche vai da nossa chapa até você.</p></article>
 <article><i class="fa-solid fa-fire" aria-hidden="true"></i><h3>Pedido quentinho</h3><p>Pode deixar o micro-ondas de lado. É só abrir e aproveitar.</p></article>
-</div>
-<section id="avaliacoes-clientes" aria-labelledby="titulo-avaliacoes">
-  <h2 id="titulo-avaliacoes">Avaliações no Google</h2>
-  <figure><figcaption><strong>jessica dias</strong><span aria-label="5 de 5 estrelas">★★★★★</span></figcaption><blockquote>“… gostei bastante do atendimento de entrega e da isca de frango, uma delícia!”</blockquote></figure>
-  <figure><figcaption><strong>meire jo</strong><span aria-label="5 de 5 estrelas">★★★★★</span></figcaption><blockquote>“Comida perfeita, saborosa.”</blockquote></figure>
-  <figure><figcaption><strong>Denis Aislan Fiuza</strong><span aria-label="5 de 5 estrelas">★★★★★</span></figcaption><blockquote>“Chegou quente, entrega rápida!”</blockquote></figure>
-</section>
-</main>
+</div></main>
 
 
 <div id="modalDetalhes" role="dialog" aria-label="Detalhes do produto" class="modal-detalhes">
@@ -540,6 +546,19 @@
   </div>
 </div>
 
+<button class="avaliacoes-bola" type="button" popovertarget="avaliacoes-clientes"
+        aria-label="Abrir avaliações dos clientes no Google" title="Avaliações no Google">
+  <span aria-hidden="true">★</span>
+</button>
+<aside id="avaliacoes-clientes" popover aria-labelledby="titulo-avaliacoes">
+  <div class="avaliacoes-topo">
+    <h2 id="titulo-avaliacoes">Avaliações no Google</h2>
+    <button type="button" popovertarget="avaliacoes-clientes" popovertargetaction="hide" aria-label="Fechar avaliações">×</button>
+  </div>
+<figure><figcaption><strong>jessica dias</strong><span aria-label="5 de 5 estrelas">★★★★★</span></figcaption><blockquote>“… gostei bastante do atendimento de entrega e da isca de frango, uma delícia!”</blockquote></figure>
+<figure><figcaption><strong>meire jo</strong><span aria-label="5 de 5 estrelas">★★★★★</span></figcaption><blockquote>“Comida perfeita, saborosa.”</blockquote></figure>
+<figure><figcaption><strong>Denis Aislan Fiuza</strong><span aria-label="5 de 5 estrelas">★★★★★</span></figcaption><blockquote>“Chegou quente, entrega rápida!”</blockquote></figure>
+</aside>
 
 <div class="carrinho-barra" onclick="abrirCarrinho()">
   <span>🛒 Meu Carrinho</span>
