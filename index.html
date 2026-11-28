@@ -21,6 +21,21 @@
       font: 700 .78rem/1.4 Poppins, sans-serif;
       letter-spacing: .04em;
     }
+    #modalOferta { display: none; }
+    @media (max-width: 760px) {
+      #modalOferta:not([hidden]) { display: table; padding: .25rem .6rem; border-radius: .35rem; background: #181410; color: #ffd66e; font-weight: 700; }
+      main .grid .item.produto-foto > .bf-selo {
+        display: block;
+        position: absolute;
+        top: 6px;
+        left: 6px;
+        z-index: 2;
+        margin: 0;
+        padding: 3px 6px;
+        font-size: 11px;
+        pointer-events: none;
+      }
+    }
     .nome del { font-size: .85em; font-weight: normal; }
   </style>
 </head>
@@ -68,9 +83,10 @@
          data-imagens='["imagens/burguer1.jpg"]'
          onclick="abrirDetalhesPedido(this)">
       <img src="imagens/burguer1.jpg" alt="Simbas Burguer">
-      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Simbas Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Simbas Burguer por R$ 15,30" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>SAINDO POR APENAS R$ 15,30</span></button>
 
-      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Simbas Burguer — <del>R$17,00</del> <strong>R$15,30</strong></p>
+      <span class="bf-selo">BLACK FRIDAY 10%</span>
+      <p class="nome">Simbas Burguer — <del>R$17,00</del> <strong>R$15,30</strong></p>
 
       <p class="descricao">
         Hambúrguer artesanal 90g, queijo, pão brioche, alface americano e cebola roxa.
@@ -99,9 +115,10 @@
          data-imagens='["imagens/burguer2.jpg"]'
          onclick="abrirDetalhesPedido(this)">
       <img src="imagens/burguer2.jpg" alt="Nala Burguer">
-      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Nala Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Nala Burguer por R$ 18,00" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>SAINDO POR APENAS R$ 18,00</span></button>
 
-      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Nala Burguer — <del>R$20,00</del> <strong>R$18,00</strong></p>
+      <span class="bf-selo">BLACK FRIDAY 10%</span>
+      <p class="nome">Nala Burguer — <del>R$20,00</del> <strong>R$18,00</strong></p>
 
       <p class="descricao">
         Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano e cebola caramelizada.
@@ -130,9 +147,10 @@
          data-imagens='["imagens/burguer3.jpg"]'
          onclick="abrirDetalhesPedido(this)">
       <img src="imagens/burguer3.jpg" alt="Pumbas Burguer">
-      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Pumbas Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Pumbas Burguer por R$ 22,50" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>SAINDO POR APENAS R$ 22,50</span></button>
 
-      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Pumbas Burguer — <del>R$25,00</del> <strong>R$22,50</strong></p>
+      <span class="bf-selo">BLACK FRIDAY 10%</span>
+      <p class="nome">Pumbas Burguer — <del>R$25,00</del> <strong>R$22,50</strong></p>
 
       <p class="descricao">
         Hambúrguer artesanal 90g, queijo, pão brioche, molho da casa, alface americano, tomate e bacon.
@@ -161,9 +179,10 @@
          data-imagens='["imagens/burguer5.jpg"]'
          onclick="abrirDetalhesPedido(this)">
       <img src="imagens/burguer5.jpg" alt="Mufasa Burguer">
-      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Mufasa Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Mufasa Burguer por R$ 21,60" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>SAINDO POR APENAS R$ 21,60</span></button>
 
-      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Mufasa Burguer — <del>R$24,00</del> <strong>R$21,60</strong></p>
+      <span class="bf-selo">BLACK FRIDAY 10%</span>
+      <p class="nome">Mufasa Burguer — <del>R$24,00</del> <strong>R$21,60</strong></p>
 
       <p class="descricao">
         Hambúrguer artesanal 100g, queijo, pão brioche, molho da casa, queijo chapeado e cebola caramelizada.
@@ -192,9 +211,10 @@
          data-imagens='["imagens/burguer4.jpg"]'
          onclick="abrirDetalhesPedido(this)">
       <img src="imagens/burguer4.jpg" alt="Kiara Burguer">
-      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Kiara Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Kiara Burguer por R$ 21,60" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>SAINDO POR APENAS R$ 21,60</span></button>
 
-      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Kiara Burguer — <del>R$24,00</del> <strong>R$21,60</strong></p>
+      <span class="bf-selo">BLACK FRIDAY 10%</span>
+      <p class="nome">Kiara Burguer — <del>R$24,00</del> <strong>R$21,60</strong></p>
 
       <p class="descricao">
         Hambúrguer artesanal com ingredientes selecionados no pão brioche.
@@ -223,9 +243,10 @@
          data-imagens='["imagens/timao.jpg"]'
          onclick="abrirDetalhesPedido(this)">
       <img src="imagens/timao.jpg" alt="Timão Burguer">
-      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Timão Burguer" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Timão Burguer por R$ 22,50" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>SAINDO POR APENAS R$ 22,50</span></button>
 
-      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Timão Burguer — <del>R$25,00</del> <strong>R$22,50</strong></p>
+      <span class="bf-selo">BLACK FRIDAY 10%</span>
+      <p class="nome">Timão Burguer — <del>R$25,00</del> <strong>R$22,50</strong></p>
 
       <p class="descricao">
         Hambúrguer artesanal com duas carnes de 60g, queijo e cebola ao mel no pão brioche.
@@ -364,9 +385,10 @@
   
     <div class="item produto-foto" data-nome="Batata com Bacon e Cheddar" data-preco="18.00" data-descricao="Porção de batatas fritas crocantes cobertas com bacon e cheddar cremoso." data-imagens='["imagens/batatached.jpg"]' >
       <img src="imagens/batatached.jpg" alt="Batata com Bacon e Cheddar">
-      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata com Bacon e Cheddar" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata com Bacon e Cheddar por R$ 18,00" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>SAINDO POR APENAS R$ 18,00</span></button>
 
-      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Batata c/ Bacon e Cheddar — <del>R$20,00</del> <strong>R$18,00</strong></p>
+      <span class="bf-selo">BLACK FRIDAY 10%</span>
+      <p class="nome">Batata c/ Bacon e Cheddar — <del>R$20,00</del> <strong>R$18,00</strong></p>
 
       <p class="descricao">
         Porção de batatas fritas crocantes cobertas com bacon e cheddar cremoso.
@@ -389,9 +411,10 @@
 
     <div class="item produto-foto" data-nome="Batata Pequena" data-preco="10.80" data-descricao="Porção pequena de batatas fritas crocantes." data-imagens='["imagens/batata.jpg"]' >
       <img src="imagens/batata.jpg" alt="Batata Pequena">
-      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata Pequena" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata Pequena por R$ 10,80" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>SAINDO POR APENAS R$ 10,80</span></button>
 
-      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Batata Pequena — <del>R$12,00</del> <strong>R$10,80</strong></p>
+      <span class="bf-selo">BLACK FRIDAY 10%</span>
+      <p class="nome">Batata Pequena — <del>R$12,00</del> <strong>R$10,80</strong></p>
 
       <p class="descricao">
         Porção pequena de batatas fritas crocantes.
@@ -413,9 +436,10 @@
 
     <div class="item produto-foto" data-nome="Batata Média" data-preco="15.30" data-descricao="Porção média de batatas fritas crocantes." data-imagens='["imagens/batata.jpg"]' >
       <img src="imagens/batata.jpg" alt="Batata Média">
-      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata Média" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata Média por R$ 15,30" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>SAINDO POR APENAS R$ 15,30</span></button>
 
-      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Batata Média — <del>R$17,00</del> <strong>R$15,30</strong></p>
+      <span class="bf-selo">BLACK FRIDAY 10%</span>
+      <p class="nome">Batata Média — <del>R$17,00</del> <strong>R$15,30</strong></p>
 
       <p class="descricao">
         Porção média de batatas fritas crocantes.
@@ -437,9 +461,10 @@
 
     <div class="item produto-foto" data-nome="Batata Grande" data-preco="22.50" data-descricao="Porção grande de batatas fritas crocantes." data-imagens='["imagens/batata.jpg"]' >
       <img src="imagens/batata.jpg" alt="Batata Grande">
-      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata Grande" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
+      <button class="abrir-foto" type="button" aria-label="Ver detalhes de Batata Grande por R$ 22,50" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>SAINDO POR APENAS R$ 22,50</span></button>
 
-      <p class="nome"><span class="bf-selo">BLACK FRIDAY 10%</span>Batata Grande — <del>R$25,00</del> <strong>R$22,50</strong></p>
+      <span class="bf-selo">BLACK FRIDAY 10%</span>
+      <p class="nome">Batata Grande — <del>R$25,00</del> <strong>R$22,50</strong></p>
 
       <p class="descricao">
         Porção grande de batatas fritas crocantes.
@@ -532,6 +557,7 @@
     <div class="modal-info">
       <h2 id="modalNome"></h2>
 
+      <p id="modalOferta" hidden>Saindo hoje com 10% de desconto!</p>
       <p id="modalDescricao"></p>
 
       <p class="modal-preco" id="modalPreco"></p>
@@ -572,6 +598,7 @@
 <script>
 function abrirDetalhesPedido(card) {
   document.getElementById("observacaoItem").value = "";
+  document.getElementById("modalOferta").hidden = !card.querySelector(".bf-selo");
   abrirModalItem(card);
 }
 
