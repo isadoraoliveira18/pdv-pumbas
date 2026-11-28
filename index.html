@@ -37,6 +37,9 @@
       }
     }
     .nome del { font-size: .85em; font-weight: normal; }
+    #promocoes .grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); margin-top: 1rem; }
+    #promocoes .oferta-semana { display: flex; flex-direction: column; justify-content: space-between; gap: .6rem; }
+    #promocoes .foto-oferta { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .6rem; }
   </style>
 </head>
 
@@ -56,7 +59,9 @@
       <li><a href="#hamburguer">Hambúrgueres</a></li>
       <li><a href="#petiscos">Petiscos e batatas</a></li>
       <li><a href="#bebida">Bebidas</a></li>
-      <li><a href="#combo">Combos</a></li>
+      <!-- Temporariamente fora do cardápio.
+<li><a href="#combo">Combos</a></li>
+-->
       <li><a href="#promocoes">Promoções da semana</a></li>
     </ul></nav>
     <div class="menu-contatos">
@@ -303,7 +308,7 @@
     </div>
 
     <div class="item produto-foto" data-nome="Refrigerante Litro" data-preco="8" data-descricao="Garrafa 1 litro gelada. Pergunte os sabores disponíveis." data-imagens='["imagens/litro.jpg"]' >
-      <img src="imagens/litro.jpg" alt="Refrigerante Litro">
+      <img src="imagens/litro.png" alt="Refrigerante Litro">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Refrigerante Litro" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Refrigerante Litro - R$8,00</p>
@@ -326,7 +331,8 @@
       </button>
     </div>
 
-      <div class="item produto-foto" data-nome="Refrigerante 2 L" data-preco="15" data-descricao="Garrafa 2 litros gelada. Pergunte os sabores disponíveis." data-imagens='["imagens/litro.jpg"]' >
+      <!-- Temporariamente fora do cardápio.
+<div class="item produto-foto" data-nome="Refrigerante 2 L" data-preco="15" data-descricao="Garrafa 2 litros gelada. Pergunte os sabores disponíveis." data-imagens='["imagens/litro.jpg"]' >
       <img src="imagens/litro.jpg" alt="Refrigerante 2 L">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Refrigerante 2 L" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
@@ -349,6 +355,7 @@
         Adicionar
       </button>
     </div>
+-->
   </div>
 </section>
 
@@ -358,7 +365,8 @@
 
   <div class="grid">
 
-    <div class="item produto-foto" data-nome="Isca de Frango 250g" data-preco="25" data-descricao="Iscas de frango empanadas e crocantes, fritas na hora. Acompanha 2 molhos." data-imagens='["imagens/isca.jpg"]' >
+    <!-- Temporariamente fora do cardápio.
+<div class="item produto-foto" data-nome="Isca de Frango 250g" data-preco="25" data-descricao="Iscas de frango empanadas e crocantes, fritas na hora. Acompanha 2 molhos." data-imagens='["imagens/isca.jpg"]' >
       <img src="imagens/isca.jpg" alt="Isca de Frango">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Isca de Frango 250g" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
@@ -381,6 +389,7 @@
     Adicionar
   </button>
 </div>
+-->
 
   
     <div class="item produto-foto" data-nome="Batata com Bacon e Cheddar" data-preco="18.00" data-descricao="Porção de batatas fritas crocantes cobertas com bacon e cheddar cremoso." data-imagens='["imagens/batatached.jpg"]' >
@@ -488,13 +497,14 @@
 </section>
 
 
+<!-- Temporariamente fora do cardápio.
 <section id="combo">
   <h2>🍔 Combos</h2>
 
   <div class="grid">
 
-    <div class="item produto-foto" data-nome="Combo Rei Leão" data-preco="32" data-descricao="Hambúrguer + batata pequena + refrigerante lata." data-imagens='["imagens/combo.jpg"]' >
-      <img src="imagens/combo.jpg" alt="Combo Rei Leão">
+    <div class="item produto-foto" data-nome="Combo Rei Leão" data-preco="32" data-descricao="Hambúrguer + batata pequena + refrigerante lata." data-imagens='["imagens/combo.png"]' >
+      <img src="imagens/combo.png" alt="Combo Rei Leão">
       <button class="abrir-foto" type="button" aria-label="Ver detalhes de Combo Rei Leão" aria-haspopup="dialog" onclick="event.stopPropagation(); abrirDetalhesPedido(this.parentElement)"><span>Clique para ver mais</span></button>
 
       <p class="nome">Combo Rei Leão - R$32,00</p>
@@ -520,12 +530,36 @@
   <article class="item novidade"><span aria-hidden="true">✦</span><h3 class="nome">Combo Família</h3><p>Em breve</p></article>
   </div>
 </section>
+-->
 
 </section>
 
 <section id="promocoes"><h2>Promoções da semana</h2>
-<!-- Substitua o texto pela oferta e pelo preço da semana. -->
-<p>Black Friday: 10% de desconto em todos os hambúrgueres e porções de batata.</p></section>
+<p>Black Friday: 10% de desconto em todos os hambúrgueres e porções de batata.</p>
+  <div class="grid">
+    <article class="item oferta-semana" data-nome="1 Simba + 1 batata" data-preco="24.99"
+             data-descricao="Promoção da semana." data-imagens='["imagens/HB.png"]'>
+      <img class="foto-oferta" src="imagens/HB.png" alt="1 Simba + 1 batata" loading="lazy">
+      <h3 class="nome">1 Simba + 1 batata</h3>
+      <button type="button" class="btn-add" aria-haspopup="dialog"
+              aria-label="Pedir 1 Simba + 1 batata por R$ 24,99" onclick="abrirDetalhesPedido(this.parentElement)">Pedir por R$ 24,99</button>
+    </article>
+    <article class="item oferta-semana" data-nome="1 batata M + 1 refri lata + molho grátis" data-preco="28.99"
+             data-descricao="Promoção da semana." data-imagens='["imagens/br.png"]'>
+      <img class="foto-oferta" src="imagens/br.png" alt="1 batata M + 1 refri lata + molho grátis" loading="lazy">
+      <h3 class="nome">1 batata M + 1 refri lata + molho grátis</h3>
+      <button type="button" class="btn-add" aria-haspopup="dialog"
+              aria-label="Pedir 1 batata M + 1 refri lata + molho grátis por R$ 28,99" onclick="abrirDetalhesPedido(this.parentElement)">Pedir por R$ 28,99</button>
+    </article>
+    <article class="item oferta-semana" data-nome="1 Simba + 1 Nala + 1 refri de 1 L" data-preco="38.99"
+             data-descricao="Promoção da semana." data-imagens='["imagens/2b.png"]'>
+      <img class="foto-oferta" src="imagens/2b.png" alt="1 Simba + 1 Nala + 1 refri de 1 L" loading="lazy">
+      <h3 class="nome">1 Simba + 1 Nala + 1 refri de 1 L</h3>
+      <button type="button" class="btn-add" aria-haspopup="dialog"
+              aria-label="Pedir 1 Simba + 1 Nala + 1 refri de 1 L por R$ 38,99" onclick="abrirDetalhesPedido(this.parentElement)">Pedir por R$ 38,99</button>
+    </article>
+  </div>
+</section>
 <section class="local" aria-labelledby="local-titulo">
   <div>
     <h2 id="local-titulo">Localização e delivery</h2>
